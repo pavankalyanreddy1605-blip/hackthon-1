@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intelligent Campus Information System</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="bg-blue-700 text-white rounded-lg shadow-md p-6 mb-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fas fa-university text-4xl mr-4"></i>
+                    <div>
+                        <h1 class="text-2xl font-bold">Intelligent Campus Information System</h1>
+                        <p class="text-blue-200">Your AI-powered campus assistant</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <button
+                        class="bg-white text-blue-700 px-4 py-2 rounded-lg font-semibold hover:bg-blue-100 transition"
+                    >
+                        <i class="fas fa-user mr-2"></i>Student Login
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Sidebar - Information Modules -->
+            <div class="lg:col-span-1 space-y-6">
+                <!-- Quick Info Cards -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                        <i class="fas fa-info-circle mr-2"></i>Quick Information
+                    </h2>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center p-3 bg-blue-100 rounded-lg">
+                            <div class="bg-blue-200 p-2 rounded-full mr-3">
+                                <i class="fas fa-clock text-blue-800"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Today's Hours</h3>
+                                <p class="text-sm text-gray-700">
+                                    Library: 9AM - 9PM
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center p-3 bg-green-100 rounded-lg">
+                            <div class="bg-green-200 p-2 rounded-full mr-3">
+                                <i class="fas fa-utensils text-green-800"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Dining Special</h3>
+                                <p class="text-sm text-gray-700">
+                                    Taco Tuesday at West Dining Hall
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center p-3 bg-purple-100 rounded-lg">
+                            <div class="bg-purple-200 p-2 rounded-full mr-3">
+                                <i class="fas fa-calendar-day text-purple-800"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Upcoming Event</h3>
+                                <p class="text-sm text-gray-700">
+                                    Spring Career Fair - April 20th, 10AM-4PM
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                        <i class="fas fa-compass mr-2"></i>Campus Services
+                    </h2>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-book-open text-blue-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Library</p>
+                        </a>
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-utensils text-green-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Dining</p>
+                        </a>
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-calendar-alt text-purple-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Events</p>
+                        </a>
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-clipboard-list text-red-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Courses</p>
+                        </a>
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-id-card text-yellow-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Admin</p>
+                        </a>
+                        <a href="#" class="p-3 bg-gray-100 rounded-lg text-center hover:bg-blue-100 transition">
+                            <i class="fas fa-map-marker-alt text-gray-700 text-xl mb-1"></i>
+                            <p class="text-sm font-medium">Map</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Chat Area -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-lg shadow-md h-full flex flex-col">
+                    <!-- Chat Header -->
+                    <div class="p-4 border-b flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-blue-200 flex items-center justify-center mr-3">
+                            <i class="fas fa-robot text-blue-800"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Campus Assistant</h3>
+                            <p class="text-xs text-gray-500">AI-powered support</p>
+                        </div>
+                        <div class="ml-auto flex space-x-2">
+                            <button class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center">
+                                <i class="fas fa-ellipsis-h text-gray-600"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chat Messages -->
+                    <div class="flex-1 p-4 overflow-y-auto" style="max-height: 400px">
+                        <div class="space-y-4" id="chat-messages">
+                            <!-- Initial bot message -->
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-blue-200 flex items-center justify-center mr-3 flex-shrink-0">
+                                    <i class="fas fa-robot text-blue-800"></i>
+                                </div>
+                                <div class="bg-blue-100 rounded-lg p-3 max-w-xs md:max-w-md">
+                                    <p>Hello! I'm your campus assistant. How can I help you today?</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Input -->
+                    <div class="p-4 border-t">
+                        <div class="flex space-x-2">
+                            <input
+                                type="text"
+                                id="chat-input"
+                                placeholder="Type your question here..."
+                                class="flex-1 border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600"
+                            />
+                            <button id="send-btn" class="bg-blue-700 text-white rounded-lg px-4 py-2 hover:bg-blue-800 transition">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-2">
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">Library resources</button>
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">Course schedule</button>
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">Campus map</button>
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">IT support</button>
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">College timings</button>
+                            <button class="quick-reply bg-gray-100 text-xs py-1 px-2 rounded hover:bg-gray-200 transition">Sports facilities</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Information Sections -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Academic Schedule -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                    <i class="fas fa-calendar-alt mr-2"></i>Academic Schedule
+                </h2>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Spring Semester Begins</p>
+                            <p class="text-sm text-gray-700">February 1, 2024</p>
+                        </div>
+                        <span class="bg-blue-200 text-blue-800 text-xs py-1 px-2 rounded-full">Academic</span>
+                    </div>
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Midterm Exams</p>
+                            <p class="text-sm text-gray-700">March 18-22, 2024</p>
+                        </div>
+                        <span class="bg-red-200 text-red-800 text-xs py-1 px-2 rounded-full">Exams</span>
+                    </div>
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Summer Registration</p>
+                            <p class="text-sm text-gray-700">April 10, 2024</p>
+                        </div>
+                        <span class="bg-green-200 text-green-800 text-xs py-1 px-2 rounded-full">Registration</span>
+                    </div>
+                </div>
+                <button class="mt-4 text-blue-700 text-sm font-medium flex items-center">
+                    View full calendar
+                    <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Campus Events -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                    <i class="fas fa-calendar-day mr-2"></i>Campus Events
+                </h2>
+                <div class="space-y-3">
+                    <div class="flex items-start p-2 hover:bg-blue-50 rounded">
+                        <div class="bg-blue-200 text-blue-800 p-2 rounded mr-3 text-center" style="min-width: 50px">
+                            <p class="text-xs font-bold">TODAY</p>
+                            <p class="text-lg font-bold">3:00</p>
+                            <p class="text-xs">PM</p>
+                        </div>
+                        <div>
+                            <p class="font-medium">AI & Robotics Seminar</p>
+                            <p class="text-sm text-gray-700">Science Hall, Room 101</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start p-2 hover:bg-blue-50 rounded">
+                        <div class="bg-purple-200 text-purple-800 p-2 rounded mr-3 text-center" style="min-width: 50px">
+                            <p class="text-xs font-bold">TOM</p>
+                            <p class="text-lg font-bold">5:30</p>
+                            <p class="text-xs">PM</p>
+                        </div>
+                        <div>
+                            <p class="font-medium">Spring Music Concert</p>
+                            <p class="text-sm text-gray-700">Main Auditorium</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start p-2 hover:bg-blue-50 rounded">
+                        <div class="bg-green-200 text-green-800 p-2 rounded mr-3 text-center" style="min-width: 50px">
+                            <p class="text-xs font-bold">FRI</p>
+                            <p class="text-lg font-bold">1:00</p>
+                            <p class="text-xs">PM</p>
+                        </div>
+                        <div>
+                            <p class="font-medium">Volunteer Day</p>
+                            <p class="text-sm text-gray-700">Community Center</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="mt-4 text-blue-700 text-sm font-medium flex items-center">
+                    See all events
+                    <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Dining Services -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                    <i class="fas fa-utensils mr-2"></i>Dining Services
+                </h2>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="font-medium">West Dining Hall</h3>
+                            <span class="text-sm bg-green-200 text-green-800 py-0.5 px-2 rounded-full">Open</span>
+                        </div>
+                        <p class="text-sm text-gray-700">7:30 AM - 7:30 PM</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="font-medium">Campus Coffee Shop</h3>
+                            <span class="text-sm bg-green-200 text-green-800 py-0.5 px-2 rounded-full">Open</span>
+                        </div>
+                        <p class="text-sm text-gray-700">7:00 AM - 8:30 PM</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="font-medium">Eastside Grill</h3>
+                            <span class="text-sm bg-red-200 text-red-800 py-0.5 px-2 rounded-full">Closed</span>
+                        </div>
+                        <p class="text-sm text-gray-700">Opens at 11:00 AM</p>
+                    </div>
+                </div>
+                <button class="mt-4 text-blue-700 text-sm font-medium flex items-center">
+                    View menus & hours
+                    <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                </button>
+            </div>
+
+            <!-- College Timings (New Section) -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                    <i class="fas fa-clock mr-2"></i>College Timings
+                </h2>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Campus Opening Time</p>
+                            <p class="text-sm text-gray-700">Monday - Friday: 7:00 AM</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Campus Closing Time</p>
+                            <p class="text-sm text-gray-700">Monday - Friday: 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center p-2 hover:bg-blue-50 rounded">
+                        <div>
+                            <p class="font-medium">Weekend Hours</p>
+                            <p class="text-sm text-gray-700">Saturday & Sunday: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="mt-4 text-blue-700 text-sm font-medium flex items-center">
+                    More details
+                    <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Sports Facilities (New Section) -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                    <i class="fas fa-basketball-ball mr-2"></i>Sports Facilities
+                </h2>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <h3 class="font-medium">Sports Center Hours</h3>
+                            <span class="text-sm bg-green-200 text-green-800 py-0.5 px-2 rounded-full">Open</span>
+                        </div>
+                        <p class="text-sm text-gray-700">6:00 AM - 11:00 PM (Mon-Fri)</p>
+                        <p class="text-sm text-gray-700">8:00 AM - 9:00 PM (Sat-Sun)</p>
+                    </div>
+                   
